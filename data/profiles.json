@@ -1,0 +1,67 @@
+[
+  {
+    "nome": "Instagram Stories",
+    "modo_redimensionamento": "fixo",
+    "largura": 1080,
+    "altura": 1920,
+    "porcentagem": 100,
+    "formato_saida": "JPG",
+    "qualidade": 90,
+    "modo_ajuste": "recortar",
+    "cor_fundo": "#FFFFFF",
+    "modo_renomeacao": "original",
+    "prefixo": "stories_"
+  },
+  {
+    "nome": "Instagram Feed",
+    "modo_redimensionamento": "fixo",
+    "largura": 1080,
+    "altura": 1080,
+    "porcentagem": 100,
+    "formato_saida": "JPG",
+    "qualidade": 90,
+    "modo_ajuste": "recortar",
+    "cor_fundo": "#FFFFFF",
+    "modo_renomeacao": "original",
+    "prefixo": "feed_"
+  },
+  {
+    "nome": "E-commerce",
+    "modo_redimensionamento": "fixo",
+    "largura": 800,
+    "altura": 800,
+    "porcentagem": 100,
+    "formato_saida": "JPG",
+    "qualidade": 85,
+    "modo_ajuste": "conter",
+    "cor_fundo": "#FFFFFF",
+    "modo_renomeacao": "prefixo",
+    "prefixo": "produto_"
+  },
+  {
+    "nome": "Wallpaper HD",
+    "modo_redimensionamento": "fixo",
+    "largura": 1920,
+    "altura": 1080,
+    "porcentagem": 100,
+    "formato_saida": "PNG",
+    "qualidade": 100,
+    "modo_ajuste": "recortar",
+    "cor_fundo": "#000000",
+    "modo_renomeacao": "original",
+    "prefixo": "wallpaper_"
+  },
+  {
+    "nome": "Web Otimizado",
+    "modo_redimensionamento": "largura",
+    "largura": 1200,
+    "altura": 800,
+    "porcentagem": 100,
+    "formato_saida": "WEBP",
+    "qualidade": 80,
+    "modo_ajuste": "conter",
+    "cor_fundo": "#FFFFFF",
+    "modo_renomeacao": "original",
+    "prefixo": "web_"
+  }
+]
